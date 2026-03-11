@@ -53,3 +53,13 @@ Em 2050 você terá: ${quantosAnos2050} anos!`
     );
 
 }
+function(){
+    let salario = Number(document.getElementById("salario").value)
+    let horas = Number(document.getElementById("horas").value)
+    let total
+    if(horas < 40){
+        total = horas * salario
+    }else{
+        total = (40 * salario) + ((horas - 40) * (salario * 3))
+    }
+}
