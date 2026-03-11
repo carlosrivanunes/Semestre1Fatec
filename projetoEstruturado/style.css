@@ -1,0 +1,33 @@
+img{
+    width: 20%;
+    margin: 20px 40px 20px 40px;
+}
+main{
+    border: 10px solid red;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-left: 30px;
+    margin-top: 10px;
+    margin: 20px 40px 20px 40px;
+    padding: 10px;
+}
+
+header{
+    border: 10px solid red;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-left: 30px;
+    margin-top: 10px;
+    margin: 20px 40px 20px 40px;
+    padding: 10px;
+}
+
+footer{
+    border: 10px solid red;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-left: 30px;
+    margin-top: 10px;
+    margin: 20px 40px 20px 40px;
+    padding: 10px;
+}

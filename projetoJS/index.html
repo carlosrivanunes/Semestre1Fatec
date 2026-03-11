@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <title>Calculadora Simples</title>
+</head>
+
+<body>
+    <h2>Minha Calculadora</h2>
+
+    <label for="n1">Número 1:</label>
+    <input type="number" id="n1"> <br><br>
+
+    <label for="n2">Número 2:</label>
+    <input type="number" id="n2">
+    <br><br>
+
+    <input type="button" value="Somar" onclick="calcular('+')">
+    <input type="button" value="Subtrair" onclick="calcular('-')">
+    <input type="button" value="Multiplicar" onclick="calcular('*')">
+    <input type="button" value="Dividir" onclick="calcular('/')">
+    <br><br>
+
+    <h2>Calculo nascimento</h2>
+    <label for="nacimento">Ano de nascimento: </label>
+    <input type="number" id="nacimento">
+
+    <br><br>
+
+
+
+    <input type="button" value="valores do nacimento" onclick="nacimento()">
+
+
+    <h2>aumento de sálario</h2>
+
+    <label for="base">Base do triângilo: </label>
+    <input type="text" name="base" id="base">
+    <br>
+    <label for="altura">Altura do triângulo: </label>
+    <input type="text" name="altura" id="altura">
+
+    <input type="button" value="calculo da área" onclick="triangulo()">
+
+    <h2>IMPAR ou PAR</h2>
+    <script>
+        let num = Math.floor(Math.random() * 100 ) 
+
+        if (num % 2 == 1) {
+            document.writeln("o numero " + num + " é impar")
+        }else{
+            document.writeln("o numero " + num + " é par")
+        }
+    </script>
+
+    <h2>Salário</h2>
+    
+    <label for="salario">Salário por hora: </label>
+    <input type="number" id="salario">
+    <label for="horas">Horas trabalhadas: </label>
+    <input type="number" id="horas">
+
+    <input type="button" value="calculo da área" onclick="salario()">
+
+
+</body>
+
+</html>
